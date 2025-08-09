@@ -110,4 +110,41 @@ const sr = ScrollReveal({
 
 sr.reveal(`.home__perfil, .about__image, .contact__mail`, {origin: 'right'})
 sr.reveal(`.home__name, .home__info, .about__container .section__title-1, .about__info, .contact__social, .contact__data`, {origin: 'left'})
-sr.reveal(`.services__card, .projects__card`, {interval: 100})
+sr.reveal(`.services__card, .projects__card, .certification__card`, {interval: 100})
+
+/*=============== MODAL FUNCTIONALITY ===============*/
+function openModal(modalId) {
+   const modal = document.getElementById(modalId);
+   modal.style.display = 'block';
+   document.body.style.overflow = 'hidden'; // Prevent background scroll
+}
+
+function closeModal(modalId) {
+   const modal = document.getElementById(modalId);
+   modal.style.display = 'none';
+   document.body.style.overflow = 'auto'; // Restore background scroll
+}
+
+// Close modal when clicking outside of it
+window.onclick = function(event) {
+   const modals = document.querySelectorAll('.modal');
+   modals.forEach(modal => {
+      if (event.target === modal) {
+         modal.style.display = 'none';
+         document.body.style.overflow = 'auto';
+      }
+   });
+}
+
+// Close modal with Escape key
+document.addEventListener('keydown', function(event) {
+   if (event.key === 'Escape') {
+      const modals = document.querySelectorAll('.modal');
+      modals.forEach(modal => {
+         if (modal.style.display === 'block') {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+         }
+      });
+   }
+});

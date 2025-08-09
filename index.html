@@ -47,6 +47,10 @@
                   </li>
                   
                   <li class="nav__item">
+                     <a href="#certifications" class="nav__link">Certifications</a>
+                  </li>
+                  
+                  <li class="nav__item">
                      <a href="resume.html" class="nav__link">Resume</a>
                   </li>
                   
@@ -482,6 +486,107 @@
             </div>
          </section>
 
+         <!--==================== CERTIFICATIONS ====================-->
+         <section class="certifications section" id="certifications">
+            <div class="container">
+               <h2 class="section__title-1">
+                  <span>Certifications</span>
+               </h2>
+
+               <div class="certifications__container">
+                  <div class="certifications__content">
+                     <div class="certification__card" onclick="openModal('modal1')">
+                        <div class="certification__image">
+                           <img src="assets/img/Data_Science.png" alt="Data Science 101 Certificate" class="certification__img">
+                           <div class="certification__overlay">
+                              <i class="ri-eye-line certification__icon"></i>
+                              <span class="certification__text">Click to view</span>
+                           </div>
+                        </div>
+                        <div class="certification__info">
+                           <h3 class="certification__title">Data Science 101</h3>
+                           <p class="certification__subtitle">IBM - Cognitive Class</p>
+                           <p class="certification__date">October 30, 2024</p>
+                           <p class="certification__description">
+                              Successfully completed comprehensive Data Science fundamentals course covering statistical analysis, 
+                              data visualization, and machine learning concepts through IBM's developer skills network.
+                           </p>
+                        </div>
+                     </div>
+
+                     <div class="certification__card" onclick="openModal('modal2')">
+                        <div class="certification__image">
+                           <img src="assets/img/NullClass-undefined-Training-Certificate.png" alt="Gen AI Customer Service Bot Certificate" class="certification__img">
+                           <div class="certification__overlay">
+                              <i class="ri-eye-line certification__icon"></i>
+                              <span class="certification__text">Click to view</span>
+                           </div>
+                        </div>
+                        <div class="certification__info">
+                           <h3 class="certification__title">Gen AI Customer Service Bot</h3>
+                           <p class="certification__subtitle">NullClass</p>
+                           <p class="certification__date">August 18, 2024</p>
+                           <p class="certification__description">
+                              Completed advanced training on building real-time generative AI customer service bots, 
+                              including natural language processing and automated response systems.
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <!-- Certificate Modals -->
+         <div id="modal1" class="modal">
+            <div class="modal__content">
+               <span class="modal__close" onclick="closeModal('modal1')">&times;</span>
+               <img src="assets/img/Data_Science.png" alt="Data Science 101 Certificate" class="modal__image">
+               <div class="modal__info">
+                  <h3>Data Science 101 - IBM Cognitive Class</h3>
+                  <p><strong>Course ID:</strong> DS0101EN</p>
+                  <p><strong>Completion Date:</strong> October 30, 2024</p>
+                  <p><strong>Skills Acquired:</strong></p>
+                  <ul>
+                     <li>Statistical Analysis and Data Interpretation</li>
+                     <li>Data Visualization Techniques</li>
+                     <li>Machine Learning Fundamentals</li>
+                     <li>Python for Data Science</li>
+                     <li>Data Mining and Analytics</li>
+                  </ul>
+                  <p><strong>Certificate Verification:</strong> 
+                     <a href="https://courses.cognitiveclass.ai/certificates/3fa13ae566e3460caebb4705833714a1" target="_blank">
+                        Verify Certificate
+                     </a>
+                  </p>
+               </div>
+            </div>
+         </div>
+
+         <div id="modal2" class="modal">
+            <div class="modal__content">
+               <span class="modal__close" onclick="closeModal('modal2')">&times;</span>
+                  <img src="assets/img/NullClass-undefined-Training-Certificate.png" alt="NullClass training certificate for Learn To Build A Real Time Gen AI Customer Service Bot awarded to Bishnu Sahu. The certificate displays the NullClass logo at the top, includes the recipient name Bishnu Sahu, course title, completion date August 18 2024, and official signatures at the bottom. The design is formal and celebratory, with a white background and gold accents." class="modal__image">
+               <div class="modal__info">
+                  <h3>Learn To Build A Real Time Gen AI Customer Service Bot</h3>
+                  <p><strong>Institution:</strong> NullClass</p>
+                  <p><strong>Completion Date:</strong> August 18, 2024</p>
+                  <p><strong>Skills Acquired:</strong></p>
+                  <ul>
+                     <li>Generative AI Model Implementation</li>
+                     <li>Natural Language Processing (NLP)</li>
+                     <li>Real-time Chat Bot Development</li>
+                     <li>Customer Service Automation</li>
+                     <li>AI Integration and Deployment</li>
+                  </ul>
+                  <p><strong>Certificate Details:</strong> 
+                     GSTIN: 33AAICN0803F1ZZ<br>
+                     CIN: U80301TZ2022PTC038231
+                  </p>
+               </div>
+            </div>
+         </div>
+
          <!--==================== CONTACT ====================-->
          <section class="contact section" id="contact">
             <div class="contact__container grid">
@@ -591,6 +696,10 @@
 
                <li>
                   <a href="#websites" class="footer__link">Websites</a>
+               </li>
+
+               <li>
+                  <a href="#certifications" class="footer__link">Certifications</a>
                </li>
             </ul>
 
